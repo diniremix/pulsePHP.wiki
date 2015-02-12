@@ -1,4 +1,5 @@
-# Bases de Datos soportadas
+# Configuración de Bases de datos
+Esta sección explica las configuraciones básicas para establecer una conexión a una Base de Datos usando **PulsePHP**. El apartado de [Consultas a Bases de datos](https://github.com/diniremix/pulsePHP/wiki/queries) explica como realizar consultas a dicha Base de Datos.
 
 Conectar Bases de Datos con **PulsePHP** es extremadamente fácil, el apartado de configuraciones para las conexiones a su Base de Datos se encuentran en el archivo **/app/config/databases.php**, se deberá especificar que conexión usar por defecto, así como los datos de la misma.
 
